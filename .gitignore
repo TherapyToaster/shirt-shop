@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+review/
+shots/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.zip
+test-results/

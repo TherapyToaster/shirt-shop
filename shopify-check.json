@@ -1,0 +1,98 @@
+{
+  "shop_name": "Mr. Toasty's Shop",
+  "domain_reported_by_get_shop_info": "therapytoaster.myshopify.com",
+  "myshopify_domain_from_graphql": "5q9mzf-07.myshopify.com",
+  "print_on_demand": {
+    "printful_installed": true,
+    "printify": false,
+    "gelato": false,
+    "fulfillment_services": [
+      {
+        "handle": "manual",
+        "serviceName": "Manual",
+        "type": "MANUAL"
+      },
+      {
+        "handle": "printful",
+        "serviceName": "Printful",
+        "type": "THIRD_PARTY",
+        "inventoryManagement": true
+      }
+    ],
+    "locations": [
+      {
+        "name": "115 Seahorse Ave",
+        "isFulfillmentService": false,
+        "isActive": true
+      },
+      {
+        "name": "Printful",
+        "isFulfillmentService": true,
+        "isActive": true,
+        "serviceName": "Printful"
+      }
+    ],
+    "app_installations": [
+      {
+        "title": "Messaging",
+        "handle": "shopify-messaging",
+        "developerName": "Shopify"
+      },
+      {
+        "title": "Printful",
+        "handle": "printful",
+        "developerName": "Printful Latvia AS"
+      },
+      {
+        "title": "Shopify Grok Connector App",
+        "handle": "shopify-grok-mcp-app",
+        "developerName": "Shopify"
+      }
+    ]
+  },
+  "products": {
+    "total": 92,
+    "active": 88,
+    "draft": 4,
+    "archived": 0
+  },
+  "collections": [
+    {
+      "title": "Home page",
+      "handle": "frontpage",
+      "products": 1
+    },
+    {
+      "title": "Tees",
+      "handle": "tees",
+      "products": 48
+    },
+    {
+      "title": "Ashley Savvie's Product Line",
+      "handle": "ashley-savvie",
+      "products": 16
+    },
+    {
+      "title": "Mr. Toasty's NFTs to TEEs Collab",
+      "handle": "nfts-to-tees-collab",
+      "products": 20
+    },
+    {
+      "title": "Mr. Toasty's Merch",
+      "handle": "mr-toastys-merch",
+      "products": 72
+    },
+    {
+      "title": "Ashley Savvie Women's",
+      "handle": "ashley-savvie-womens",
+      "products": 6
+    },
+    {
+      "title": "Ashley Savvie Men's",
+      "handle": "ashley-savvie-mens",
+      "products": 10
+    }
+  ],
+  "shirts_collection": false,
+  "closest_collection": "Tees (handle: tees, 48 products)"
+}
